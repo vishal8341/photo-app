@@ -310,4 +310,5 @@ Devise.setup do |config|
   # When set to false, does not sign a user in automatically after their password is
   # changed. Defaults to true, so a user is signed in automatically after changing a password.
   # config.sign_in_after_change_password = true
+  config.secret_key = '87164fa78388f4684fe85e015c3fa2e0ce8754bb274dc6c0449db3774d39b68e91bf442e7fd6b9ead5b3261127ee6e020400267fc0374b0f4bbc2c34e7eb5c50'
 end
